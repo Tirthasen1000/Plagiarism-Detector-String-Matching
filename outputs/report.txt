@@ -1,0 +1,21 @@
+==================================================
+PLAGIARISM DETECTION REPORT
+==================================================
+
+Similarity Score: 80.56%
+
+Matched Sentences:
+
+1. Artificial Intelligence has transformed the way modern software systems operate
+2. Organizations across industries are adopting intelligent solutions to automate repetitive tasks, improve efficiency, and make data-driven decisions
+3. Data Structures and Algorithms form the foundation of efficient software development
+4. Every high-performance application relies on optimized algorithms and well-designed data structures to manage information effectively
+5. Understanding algorithmic complexity allows developers to create scalable systems that can handle large volumes of data
+6. String matching algorithms are widely used in text processing applications
+7. They help identify patterns within large bodies of text and are commonly used in search engines, plagiarism detection systems, DNA sequence analysis, and cybersecurity tools
+8. The Knuth-Morris-Pratt algorithm improves upon naive string matching by avoiding unnecessary comparisons
+9. It uses a preprocessing step to construct a Longest Prefix Suffix array, which enables the algorithm to skip portions of the text that are already known to match
+10. The Rabin-Karp algorithm uses hashing techniques to perform pattern matching
+11. Instead of comparing every character directly, it calculates hash values for the pattern and text windows
+12. Educational institutions frequently use plagiarism detection software to evaluate student submissions
+13. By comparing assignments against reference documents, such systems can identify copied content and generate similarity reports
